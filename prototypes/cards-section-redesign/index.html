@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cards Section Redesign Prototypes</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <header class="intro">
+        <p class="eyebrow">Cards Section Redesign</p>
+        <h1>Professional UI Prototypes</h1>
+        <p>
+          Two polished mobile prototypes based on the requested 5 changes.
+          Prototype 1 covers the first 3 quick wins, and Prototype 2 covers
+          the complete solution.
+        </p>
+      </header>
+
+      <section class="prototype-grid">
+        <article class="prototype">
+          <header class="prototype-header">
+            <h2>Prototype 1 - Quick Wins</h2>
+            <p>Changes 1-3: available hero, reset timing, inline wallet</p>
+            <ul class="tags">
+              <li>Available Hero</li>
+              <li>Reset Countdown</li>
+              <li>Inline Wallet</li>
+            </ul>
+          </header>
+
+          <div class="phone">
+            <div class="phone-header">
+              <div class="title">Cards</div>
+              <button class="select-card" type="button">Select Card</button>
+            </div>
+
+            <section class="bank-card bank-card--large bank-card--virtual">
+              <div class="bank-card__top">
+                <span class="chip-outline" aria-hidden="true"></span>
+                <span class="bank-card__brand">ALAAN</span>
+              </div>
+              <div class="bank-card__bottom">
+                <div>
+                  <p class="bank-card__label">Travel Expenses</p>
+                  <p class="bank-card__number">.... 3433</p>
+                </div>
+                <p class="bank-card__network">VISA</p>
+              </div>
+            </section>
+
+            <div class="dots">
+              <span class="active"></span><span></span><span></span>
+            </div>
+
+            <div class="actions-grid">
+              <button type="button">Card Details</button>
+              <button type="button">Freeze Card</button>
+              <button type="button">More Actions</button>
+            </div>
+
+            <button type="button" class="wallet-cta wallet-cta--primary">
+              Add to Apple Wallet
+            </button>
+
+            <section class="spending-card">
+              <div class="available-hero">
+                <p>Available Balance</p>
+                <strong>AED 1,600</strong>
+                <span>80% remaining</span>
+              </div>
+
+              <div class="row row--subtle">
+                <h3>All Time Limit</h3>
+                <strong>AED 2,000</strong>
+              </div>
+
+              <div class="reset-pill reset-pill--after-limit">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 5a7 7 0 0 1 6.65 4.82h-2.4a5 5 0 1 0-1.1 5.08l1.43 1.42A7 7 0 1 1 12 5Zm7-2v5h-5l1.72-1.72A9 9 0 1 0 21 12h-2a7 7 0 1 1-4.15-6.39L19 3Z"
+                  />
+                </svg>
+                <span class="js-reset-timer"></span>
+              </div>
+
+              <div class="progress-track">
+                <span class="progress-fill" style="width: 20%"></span>
+              </div>
+
+              <div class="amount-row">
+                <div>
+                  <p class="muted">Spent</p>
+                  <strong>AED 400</strong>
+                </div>
+                <div class="amount-right">
+                  <p class="muted">Available</p>
+                  <strong>AED 1,600</strong>
+                </div>
+              </div>
+
+              <button type="button" class="link-btn">
+                + Request Additional Limit
+              </button>
+            </section>
+
+            <button class="list-row" type="button">
+              <span>View All Expenses</span>
+              <span aria-hidden="true">&gt;</span>
+            </button>
+
+            <section class="wallet-inline">
+              <p>Company Wallet</p>
+              <strong>AED 0.00</strong>
+            </section>
+
+            <section class="controls-card">
+              <h3>Card Controls</h3>
+              <div class="control-row">
+                <span>Funding Source</span>
+                <strong>Primary Wallet</strong>
+              </div>
+              <div class="control-row">
+                <span>Allowed Merchant Countries</span>
+                <strong>UAE Only</strong>
+              </div>
+            </section>
+
+            <nav class="bottom-nav" aria-label="Bottom navigation">
+              <a href="#" aria-current="false">Expenses</a>
+              <a href="#" aria-current="page">Cards</a>
+              <a href="#" aria-current="false">Profile</a>
+              <a href="#" aria-current="false">Admin</a>
+            </nav>
+          </div>
+        </article>
+
+        <article class="prototype">
+          <header class="prototype-header">
+            <h2>Prototype 2 - Complete Solution</h2>
+            <p>Changes 1-5: complete hierarchy and layout optimization</p>
+            <ul class="tags">
+              <li>Optimized Layout</li>
+              <li>Prominent Progress</li>
+              <li>Above-Fold Prioritization</li>
+            </ul>
+          </header>
+
+          <div class="phone">
+            <div class="phone-header">
+              <div class="title">Cards</div>
+              <button class="select-card" type="button">Select Card</button>
+            </div>
+
+            <section class="bank-card bank-card--compact bank-card--physical">
+              <div class="bank-card__top">
+                <span class="chip-outline" aria-hidden="true"></span>
+                <span class="bank-card__brand">ALAAN</span>
+              </div>
+              <div class="bank-card__bottom">
+                <div>
+                  <p class="bank-card__label">Travel Expenses</p>
+                  <p class="bank-card__number">.... 3433</p>
+                </div>
+                <p class="bank-card__network">VISA</p>
+              </div>
+            </section>
+
+            <div class="dots">
+              <span class="active"></span><span></span><span></span>
+            </div>
+
+            <section class="spending-card spending-card--elevated">
+              <div class="available-hero available-hero--tight">
+                <p>Available Balance</p>
+                <strong>AED 1,000</strong>
+                <span>100% remaining</span>
+              </div>
+
+              <div class="row row--subtle">
+                <h3>Daily Limit</h3>
+                <strong>AED 1,000</strong>
+              </div>
+
+              <div class="reset-pill reset-pill--after-limit">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 5a7 7 0 0 1 6.65 4.82h-2.4a5 5 0 1 0-1.1 5.08l1.43 1.42A7 7 0 1 1 12 5Zm7-2v5h-5l1.72-1.72A9 9 0 1 0 21 12h-2a7 7 0 1 1-4.15-6.39L19 3Z"
+                  />
+                </svg>
+                <span class="js-reset-timer"></span>
+              </div>
+
+              <div class="progress-summary">
+                <span class="badge badge--spent">0% Spent</span>
+                <span class="badge badge--available">100% Available</span>
+              </div>
+
+              <div class="progress-track progress-track--prominent">
+                <span class="progress-fill progress-fill--prominent" style="width: 0%"></span>
+              </div>
+
+              <div class="amount-row">
+                <div>
+                  <p class="muted">Spent</p>
+                  <strong>AED 0.00</strong>
+                </div>
+                <div class="amount-right">
+                  <p class="muted">Available</p>
+                  <strong>AED 1,000</strong>
+                </div>
+              </div>
+
+              <button type="button" class="link-btn">
+                + Request Additional Limit
+              </button>
+            </section>
+
+            <div class="actions-grid actions-grid--compact">
+              <button type="button">Card Details</button>
+              <button type="button">Freeze Card</button>
+              <button type="button">More Actions</button>
+            </div>
+
+            <button type="button" class="wallet-cta wallet-cta--secondary">
+              Add to Apple Wallet
+            </button>
+
+            <section class="wallet-inline">
+              <p>Company Wallet</p>
+              <strong>AED 0.00</strong>
+            </section>
+
+            <button class="list-row" type="button">
+              <span>View All Expenses</span>
+              <span aria-hidden="true">&gt;</span>
+            </button>
+
+            <section class="controls-card">
+              <h3>Card Controls</h3>
+              <div class="control-row">
+                <span>Funding Source</span>
+                <strong>Total Limit</strong>
+              </div>
+              <div class="control-row">
+                <span>Allowed Merchant Countries</span>
+                <strong>UAE +2 more</strong>
+              </div>
+              <div class="control-row">
+                <span>ATM Withdrawals</span>
+                <strong>Enabled</strong>
+              </div>
+            </section>
+
+            <nav class="bottom-nav" aria-label="Bottom navigation">
+              <a href="#" aria-current="false">Expenses</a>
+              <a href="#" aria-current="page">Cards</a>
+              <a href="#" aria-current="false">Profile</a>
+              <a href="#" aria-current="false">Admin</a>
+            </nav>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
