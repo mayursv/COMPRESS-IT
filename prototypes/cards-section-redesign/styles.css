@@ -310,6 +310,26 @@ body {
   color: #1e1d35;
 }
 
+.row--subtle {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-top: 1px solid #f0edf9;
+  border-bottom: 0;
+  background: #faf9ff;
+}
+
+.row--subtle h3 {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #73708a;
+}
+
+.row--subtle strong {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #464162;
+}
+
 .reset-pill {
   margin: 10px 12px 0;
   display: flex;
@@ -322,6 +342,10 @@ body {
   border-radius: 10px;
   font-size: 0.82rem;
   font-weight: 500;
+}
+
+.reset-pill--after-limit {
+  margin-top: 8px;
 }
 
 .reset-pill svg {
@@ -344,7 +368,7 @@ body {
 .available-hero strong {
   display: block;
   margin-top: 4px;
-  font-size: 2rem;
+  font-size: 2.22rem;
   color: #17162f;
   line-height: 1.15;
 }
@@ -361,7 +385,7 @@ body {
 }
 
 .available-hero--tight strong {
-  font-size: 1.72rem;
+  font-size: 2rem;
 }
 
 .progress-summary {
